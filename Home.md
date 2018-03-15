@@ -7,5 +7,5 @@ This wiki contains the documentation of the ODYM software framework for dynamic 
 ## ODYM data structure and data templates
 These pages deal with the ODYM data structure and describe the available templates.
  * [Data structure](/IndEcol/ODYM/wiki/Data-structure)
- * [Deta templates](/IndEcol/ODYM/wiki/Data-templates)
+ * [Data templates](/IndEcol/ODYM/wiki/Data-templates)
 
