@@ -1,4 +1,4 @@
-##ODYM Config file description
+## ODYM Config file description
 
 On the first sheet ‘Config’ of the config file, cell D4, the desired configuration sheet with the model configuration is selected. The information in the configuration sheet is split into different groups:\
 
