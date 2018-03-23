@@ -1,6 +1,6 @@
 ## ODYM Config file description
 
-On the first sheet ‘Config’ of the config file, cell D4, the desired configuration sheet with the model configuration is selected. The information in the configuration sheet is split into different groups:\
+On the first sheet ‘Config’ of the config file, cell D4, the desired configuration sheet with the model configuration is selected. The information in the configuration sheet is split into different groups:
 
 1)	General info: 
 Contains the name of the current model setting, the script to be used, and a description. The ODYM configuration sheet points to the model script to be used, which then will import all other modules needed.
