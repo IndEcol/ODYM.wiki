@@ -1,4 +1,6 @@
 ## ODYM Config file description
+This page explains the use of the ODYM configuration file.
+The [ODYM tutorial no. 4](https://github.com/IndEcol/ODYM/blob/master/docs/ODYM%20Example%20and%20Tutorial%20No.%204.%20ODYM_Database.ipynb) shows a simple example of the formatting and use of the ODYM config file.
 
 On the first sheet ‘Config’ of the config file, cell D4, the desired configuration sheet with the model configuration is selected. The information in the configuration sheet is split into different groups:
 
