@@ -1,3 +1,6 @@
+This page explains the the ODYM data structure.
+The [ODYM tutorial no. 4](https://github.com/IndEcol/ODYM/blob/master/docs/ODYM%20Example%20and%20Tutorial%20No.%204.%20ODYM_Database.ipynb) shows a simple example of formatting and parsing data in the framework.
+
 Data on products, processes, and events enter the system model via a data model. System variables and parameters describe mass, stock, flow, composition, lifetime, efficiency, etc. of the system elements. Each system variable _X_ (stock or flow) or parameter _p_ has certain _specifiers_ or _aspects_ for which it is described. The lifetime of goods, for example, depends (at least) on the following aspects: the type of good, the year it was produced, and the region where it is used.
 
 MFA system data have general data structure X(aspect1, aspect2, aspect3, ...). Examples: 
