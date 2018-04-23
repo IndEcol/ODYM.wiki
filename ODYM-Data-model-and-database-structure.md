@@ -18,7 +18,7 @@ __Category 3)__ Split according to relation to system as a whole
 + Extrinsic data: Those that must be located in the system to make sense (actual stocks and flows, capacities, ...)
 + Intrinsice data: Those that exist independent of the systems context (nominal (on paper) fuel efficiency and material composition of specific vehicle types, standardized element composition of alloys, country ISO codes, ...)
 
-__ Category 4)__
+__ Category 4)__ Unobserved data
 + Unobservable or unobserved model parameters (allocation keys, ...)
 + Scenario data (Future population, product material composition, ...)
 
