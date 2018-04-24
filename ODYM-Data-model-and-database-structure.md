@@ -38,6 +38,10 @@ The tupel structure X(aspect1, aspect2, aspect3, ...) can be implemented in diff
 
 The storage of multidimensional data in tuples is called a [star schema database](https://en.wikipedia.org/wiki/Star_schema). A star schema database has a central element, which is a table of all data to be described by tuples of different aspects/dimensions. In this table the observation and derived data such as stocks, flows, composition, etc. can be recorded, each dataset in its type-specific dimensions. Each aspect or dimensions is then link to a custom dimesion table, which form the edges of the star and which contain the _intrinsic_ information about the different dimensions.
 
+![Star Schema Database](http://www.industrialecology.uni-freiburg.de/resources/StarSchema_ODYM.png)
+
+__Figure.__ Star Schema database, with Fact table at the center and aspect/dimension tables arranged around the fact table.
+
 ## Five generic types of extrinsic data
 Extrinsic data can be split according to categories 1 and 2 (cf. above), which leaves us with four generic data types:
 + Extensive data on objects (How much 'stuff' is where in the system?)
