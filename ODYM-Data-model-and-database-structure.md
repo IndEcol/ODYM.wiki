@@ -20,6 +20,7 @@ __Category 3)__ Split according to relation to system as a whole
 
 __Category 4)__ Unobserved data
 + Unobservable or unobserved model parameters (allocation keys, ...)
++ Unobservable indicators depending on systems context (life cycle emissions, criticality measures, ...)
 + Scenario data (Future population, product material composition, ...)
 
 ## Basic data model of material and energy flow accounting:
@@ -53,14 +54,13 @@ In total we are left with the following five generic data types (+ examples):
 + Intensive data on objects (Material composition, lifetime, prices, etc. of 'stuff' at different places in the system)
 + Intensive data on nodes (Process efficiency, yield, ownership of the different nodes/industries/transformation processes in the system)
 
-## Summary and implementation in ODYM
-The extrinsic data are modeled as different data cubes, and together they form a [data warehouse](https://en.wikipedia.org/wiki/Data_warehouse) for the project. In MFA the use of common classifications is not widely spread, and each project will have its own local classifications. For efficient data handling in larger projects there must be some agreement as to which products, regions, etc. are used.
+All data of these types are stored in tuples Fact(aspect 1, aspect 2, ...). To define a database all relevant aspects for a database and project need to be defined. 
 
-In ODYM, all different data aspects are described using discrete project-wide classifications.
-For example, a list of regions, processes, products, alloys, or waste types is agreed upon. These classifications are stored in a central file. Primary data need to be mapped to this classification, a step that happens outside ODYM. 
-Model input data must follow the project-wide classifications for each aspect.
+## Summary and implementation in ODYM
+The extrinsic data are modeled as different data cubes, and together they form a [data warehouse](https://en.wikipedia.org/wiki/Data_warehouse) for the project. In MFA the use of common classifications is not widely spread, and each project will have its own local classifications. For efficient data handling in larger projects there must be some agreement as to which products, regions, etc. are used. In ODYM, all different data aspects are described using discrete project-wide classifications. For example, a list of regions, processes, products, alloys, or waste types is agreed upon. These classifications are stored in a central file. Primary data need to be mapped to this classification, a step that happens outside ODYM. Model input data must follow the project-wide classifications for each aspect.
 
 Examples of the data templates are provided on the Data Templates page of this wiki.
+A related project is the [IE data inventory](https://docs.google.com/spreadsheets/d/1yupwhtfUiBnW5DcAzOTek03gxzH22hDzn_djzwocDGA/edit), where literature data are inventorized according to their respective aspects and types.
 
 ## References
 Löfving, E., A. Grimvall, and V. Palm. 2006. Data Cubes and Matrix Formulae for Convenient Handling of Physical Flow Data. Journal of Industrial Ecology 10(1–2): 43–60.
