@@ -4,7 +4,7 @@ The ODYM Tutorials use Jupyter notebooks that can be found under the docs folder
 
 A simple MFA system with one material (represented by the indicator element carbon 'C'), a time horizon of 30 years [1980-2010], two processes, and a time-dependent parameter is analysed.
 
-##ODYM Example no. 2. Alloying elements in recycling.
+## ODYM Example no. 2. Alloying elements in recycling.
 
 A recycling system with two end-of-life (EoL) products, two scrap types, one secondary material, and several types of losses are studied. Three chemical elements are considered: iron, copper, and manganese. A time horizon of 30 years [1980-2010], five processes, and time-dependent parameters are analysed. The processes have element-specific yield factors, meaning that the loss rates depend on the chemical element considered.
 
