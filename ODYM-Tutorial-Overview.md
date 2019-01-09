@@ -17,7 +17,7 @@ ODYM includes the Python class dynamic_stock_modelling for handling the inflow-d
 
 This tutorial shows how to use the ODYM data structure, including the classification file, the configuration file, and formatted parameter datasets.
 
-## ODYM Example no. 5. Estimating the material content of the global vehicle fleet¶
+## ODYM Example no. 5. Estimating the material content of the global vehicle fleet
 
 ODYM was designed to handle extensive MFA systems by covering multiple aspects (time, age-cohort, region, material, chemical elements, processes, goods, components, ...) in a systematic manner. Its data format is used to structure and store input data, its software structure determines how the information is organised in the computer, and its application scripts provide a working environment for conducting reproducible dynamic MFA research with comprehensive and multi-aspect systems.
 
