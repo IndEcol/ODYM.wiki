@@ -23,5 +23,24 @@ ODYM was designed to handle extensive MFA systems by covering multiple aspects (
 
 This example shows a fully-fledged application of ODYM to estimate the material composition of the global passenger vehicle fleet in 2017, covering 130 countries, 25 age-cohorts, and 25 materials. The application is controlled by a config file, reads the model parameters in standard format, performs the model computations and a Monte-Carlo simulation of the uncertainties stemming from vehicle lifetime and material composition, performs automatic mass balance checks, and stores the model procedures in a log file.
 
+The research questions asked are: **How big is the material stock currently embodied in the global passenger vehicle fleet, and when will this material become available for recycling?**
+
 The research questions asked are: How big is the material stock currently embodied in the global passenger vehicle fleet, and when will this material become available for recycling?
+
+To answer these questions a dynamic material flow analysis of the global passenger vehicle fleet and the waste management industries is performed.
+
+The dynamic MFA model has the following indices:
+
+*     t: time (1990-2017)
+*     c: age-cohort (1990-2017)
+*     r: region (130 countries accounting for most of the global vehicle fleet)
+*     g: good (passenger vehicle)
+*     p: process (vehicle markets, use phase, waste management industries, scrap markets)
+*     m: engineering materials (25)
+*     e: chemical elements (all)
+*     w: waste types (steel, Al, Cu scrap, plastics, glass, and other waste)
+
+The system definition of the model is given in the figure below. The data availability limits the temporal scope to 2017. The figure also shows the aspects of the different system variables. The total registration of vehicles, for example, is broken down into individual materials, whereas the flow of deregistered vehicles is broken down into regions, age-cohorts, and materials.
+![System Definition](https://github.com/IndEcol/ODYM/blob/master/docs/Images/ODYM_Tutorial5_SysDef.png)
+
 
